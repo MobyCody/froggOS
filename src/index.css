@@ -1,0 +1,13 @@
+:root {
+  font-family: "Lucida Console", Monaco, Consolas, monospace;
+  color: #a4e7a5;
+  background: #070b08;
+  font-synthesis: none;
+  line-height: 1.65;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 280px; min-height: 100svh; }
+button, input { font: inherit; }
+button, a { color: #b7ffbe; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid #b7ffbe; outline-offset: 3px; }
+::selection { color: #071008; background: #9ff7a7; }
